@@ -1,0 +1,47 @@
+# Audit and sanitisation working set, never ships
+_delete/
+anonymize.py
+strip_comments.py
+
+# Build outputs and dependency caches
+node_modules/
+build/
+dist/
+.next/
+out/
+cdk.out/
+.amplify/
+managed_components/
+.venv/
+__pycache__/
+*.pyc
+
+# Local env files, never ship live creds
+.env
+.env.local
+.env.*.local
+
+# IDE noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Eclipse / STM32CubeIDE workspace cache
+.e2_workspace/
+.e2_workspace_*/
+.metadata/
+*.pdom
+.settings/
+.cproject
+.project
